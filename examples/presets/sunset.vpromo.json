@@ -1,0 +1,90 @@
+{
+  "name": "Sunset Lite",
+  "app": "VPromoAds",
+  "v": 1,
+  "w": 1280,
+  "h": 640,
+  "bg": "#393636",
+  "noBg": false,
+  "bgOpacity": 1,
+  "scaleContent": true,
+  "img": {
+    "x": 787,
+    "fade": 0,
+    "zoom": 1,
+    "ox": 0,
+    "oy": 0,
+    "flip": false,
+    "opacity": 1
+  },
+  "band": {
+    "on": false,
+    "h": 113,
+    "color": "#464444",
+    "opacity": 1,
+    "line": false
+  },
+  "wm": {
+    "on": true,
+    "x": 86,
+    "y": 23,
+    "size": 57,
+    "gap": 82,
+    "rows": 2,
+    "rowGap": 74,
+    "opacity": 0.1,
+    "clip": false,
+    "text": "",
+    "font": "GTA Helvetica Extended"
+  },
+  "layers": [
+    {
+      "name": "Title",
+      "text": "ReVansV Lite",
+      "font": "GTA Helvetica Extended",
+      "size": 69.6,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.1,
+      "ls": 0,
+      "x": 38,
+      "y": 21,
+      "w": 740,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    },
+    {
+      "name": "Subtitle",
+      "text": "A Whole New Look for GTA V",
+      "font": "GTA Helvetica Extended",
+      "size": 36.8,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.1,
+      "ls": 0,
+      "x": 37,
+      "y": 96,
+      "w": 740,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    },
+    {
+      "name": "Body",
+      "text": "ReVansV Lite aims to improve GTA V with various enhancements, improvements, and new mechanics added to the game. In this version, it adds several new graphical improvements. Making Los Santos a vibrant, and lively atmosphere. This Enhancement was made thanks to Vans. A dedicated modder, and developer to the PS4 GTA V Modding Community",
+      "font": "GTA Helvetica Medium",
+      "size": 23.2,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.448,
+      "ls": 0,
+      "x": 35,
+      "y": 152,
+      "w": 745,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    }
+  ]
+}

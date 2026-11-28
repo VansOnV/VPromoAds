@@ -1,0 +1,90 @@
+{
+  "name": "Neon Nights",
+  "app": "VPromoAds",
+  "v": 1,
+  "w": 1280,
+  "h": 640,
+  "bg": "#6a6868",
+  "noBg": false,
+  "bgOpacity": 1,
+  "scaleContent": true,
+  "img": {
+    "x": 836,
+    "fade": 110,
+    "zoom": 1.1,
+    "ox": 0,
+    "oy": 0,
+    "flip": false,
+    "opacity": 1
+  },
+  "band": {
+    "on": true,
+    "h": 113,
+    "color": "#464444",
+    "opacity": 1,
+    "line": true
+  },
+  "wm": {
+    "on": true,
+    "x": 86,
+    "y": 23.000000000000004,
+    "size": 57,
+    "gap": 82.00000000000001,
+    "rows": 2,
+    "rowGap": 74,
+    "opacity": 0.1,
+    "clip": false,
+    "text": "",
+    "font": "GTA Helvetica Extended"
+  },
+  "layers": [
+    {
+      "name": "Title",
+      "text": "Neon Nights",
+      "font": "GTA Helvetica Extended",
+      "size": 69.6,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.1,
+      "ls": 0,
+      "x": 38,
+      "y": 21,
+      "w": 740,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    },
+    {
+      "name": "Subtitle",
+      "text": "A Brand New Night Look",
+      "font": "GTA Helvetica Extended",
+      "size": 36.8,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.1,
+      "ls": 0,
+      "x": 37,
+      "y": 89,
+      "w": 740,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    },
+    {
+      "name": "Body",
+      "text": "Neon Nights rebuilds the after-dark atmosphere with vivid city lights, deeper contrast and a richer night sky. Built for the PS4 GTA V modding community.",
+      "font": "GTA Helvetica Medium",
+      "size": 23.2,
+      "color": "#ffffff",
+      "opacity": 1,
+      "lh": 1.448,
+      "ls": 0,
+      "x": 35,
+      "y": 152,
+      "w": 745,
+      "align": "left",
+      "upper": false,
+      "shadow": 0
+    }
+  ]
+}
