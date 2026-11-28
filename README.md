@@ -49,7 +49,7 @@ The matching preset files are in [`examples/presets`](examples/presets). Import 
 
 - **Presets matched to real samples:** Lite · Hero, Lite · Band, Volume 1, ReVans V, and Blank.
 - **Text layers:** add, duplicate, reorder and delete as many as you like. Each one has font, size, line height, letter spacing, colour, opacity, shadow, alignment, uppercase, and a wrapping box width.
-- **GTA V typefaces built in:** Helvetica Neue Extended, Helvetica Neue Medium, Chalet London Sixty, Chalet Comprime Cologne and SignPainter House Script. Load any other TTF, OTF or WOFF file from your device too.
+- **GTA V typefaces built in:** Helvetica Neue Extended, Helvetica Neue Medium, Chalet London Sixty, Chalet Comprime Cologne and SignPainter House Script. Load any other TTF, OTF or WOFF file from your device too. The font picker previews every typeface using your own text, so you see exactly how it will look before you choose.
 - **Picture control:** choose where the picture starts, how softly it fades into the panel, zoom, shift, opacity and flip. Or just drag it on the canvas.
 - **Background:** any colour by picker or hex, a **0 to 100% opacity** control, or fully transparent.
 - **Header band:** height, colour, opacity and the thin highlight line along the top edge.
@@ -94,7 +94,7 @@ The matching preset files are in [`examples/presets`](examples/presets). Import 
 
 ### On iPhone
 
-Open the page in Safari, then **Share → Add to Home Screen**. It then opens full screen like an app. The layout is built for the iPhone 17 Pro: a canvas on top, a draggable bottom sheet for controls, and a floating tab bar. Drag the sheet's handle for a taller panel, and tap the active tab to close it. In landscape and on desktop the controls sit in a side panel. It follows your light or dark appearance setting.
+Open the page in Safari, then **Share → Add to Home Screen**. It then opens full screen like an app. The layout is built for the iPhone 17 Pro: a canvas on top, a draggable bottom sheet for controls, and a floating tab bar. Drag the sheet's handle for a taller panel, and tap the active tab to close it. The tab bar has a liquid glass pill: press and slide along it and the pill follows your finger, then release to switch tabs. On desktop it glides to whichever tab you hover. In landscape and on desktop the controls sit in a side panel. It follows your light or dark appearance setting.
 
 ## Preset file format
 
